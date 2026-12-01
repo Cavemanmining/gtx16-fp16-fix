@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "rules": [
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_9",
+   "operation": "ConvFwd",
+   "engine": 9,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_13",
+   "operation": "ConvFwd",
+   "engine": 13,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_14",
+   "operation": "ConvFwd",
+   "engine": 14,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_16",
+   "operation": "ConvFwd",
+   "engine": 16,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_17",
+   "operation": "ConvFwd",
+   "engine": 17,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_18",
+   "operation": "ConvFwd",
+   "engine": 18,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_19",
+   "operation": "ConvFwd",
+   "engine": 19,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_50",
+   "operation": "ConvFwd",
+   "engine": 50,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvFwd_58",
+   "operation": "ConvFwd",
+   "engine": 58,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_14",
+   "operation": "ConvBwdData",
+   "engine": 14,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_30",
+   "operation": "ConvBwdData",
+   "engine": 30,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_31",
+   "operation": "ConvBwdData",
+   "engine": 31,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_39",
+   "operation": "ConvBwdData",
+   "engine": 39,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_42",
+   "operation": "ConvBwdData",
+   "engine": 42,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_45",
+   "operation": "ConvBwdData",
+   "engine": 45,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  },
+  {
+   "rule_id": "gtx16xx_tc_ConvBwdData_48",
+   "operation": "ConvBwdData",
+   "engine": 48,
+   "cudnn_version_start": 91002,
+   "cudnn_version_end": 91003
+  }
+ ]
+}
